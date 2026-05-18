@@ -1,0 +1,77 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html, body{
+width: 100%;
+height: 100%;
+}
+@font-face {
+  font-family: font;
+  src: url(font3.woff);
+}
+header{
+height: 10%;
+width: 100%;
+background-color: #ececec;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding : 0px 30px ;
+font-family: font;
+font-weight: 250;
+z-index: 99;
+position: absolute;
+}
+
+.left {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap : 150px ;
+}
+.right {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap : 150px ;
+}
+
+.overlay-container{
+  height: 100%;
+  width: 100%;
+  background-color: yellow;
+  position: fixed;
+  overflow: hidden;
+}
+
+.overlay{
+  height: 200%;
+  width: 300%;
+  position: fixed;
+  left: -60%;
+  top: 300%;
+  background-color: red;
+  transition: cubic-bezier(0.05,.78,.9,.59)0.4s;
+}
+.line{
+  position: relative;
+}
+.line::before{
+  content: "";
+  height: 2px;
+  width: 0%;
+  background-color: #000;
+  position: absolute;
+  bottom: 0;
+  transition: all ease 0.5s;
+}
+.line:hover::before{
+  width: 100%;
+}
+
